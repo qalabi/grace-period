@@ -172,7 +172,7 @@ hr{border:0;border-top:1px solid var(--hair);margin:26px 0}
 .idx-d{display:block;font-size:14px;color:var(--ink2);margin-top:4px;line-height:1.45}
 
 @media (max-width:767px){
-  .table{font-size:13px}
+  .table{font-size:13px;min-width:520px}
   .table th,.table td{padding:8px 8px 8px 0}
   .table td.num,.table th.num{white-space:normal}
 }
