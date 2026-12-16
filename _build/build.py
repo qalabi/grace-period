@@ -85,8 +85,13 @@ def pager(num):
   {link(next_a, "next", "&rarr;")}
 </nav>"""
 
+def wrap_tables(html):
+    return re.sub(r'<table class="table">(.*?)</table>',
+                  lambda m: '<div class="table-scroll"><table class="table">' + m.group(1) + '</table></div>',
+                  html, flags=re.S)
+
 def article_page(a):
-    body = a["body"].strip()
+    body = wrap_tables(a["body"].strip())
     return f"""<!doctype html>
 <html lang="en">
 <head>
