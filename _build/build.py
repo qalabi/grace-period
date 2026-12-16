@@ -35,7 +35,7 @@ ALL = [HEAD_01] + [{"slug": a["slug"], "num": a["num"], "title": a["title"],
                    "published": a.get("published", "2026-12-16")} for a in ARTICLES]
 
 def head_meta(num, title, meta, slug, published):
-    url = BASE + ("" if num == "01" else slug + "/")
+    url = BASE + slug + "/"
     ld = {
         "@context": "https://schema.org",
         "@type": "Article",
